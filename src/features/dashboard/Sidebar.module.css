@@ -1,0 +1,103 @@
+.sidebar {
+    width: 240px;
+    background: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+    padding: 2rem 1rem;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+.brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-main);
+    padding-left: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-top: 2rem;
+    flex: 1;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+.link:hover {
+    background: var(--bg-app);
+    color: var(--text-main);
+}
+
+.active {
+    background: var(--accent-blue) !important;
+    color: #ffffff !important;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: var(--border-color);
+    margin: 1rem 0;
+}
+
+/* User Widget Support Card */
+.supportBox {
+    background: rgba(15, 98, 254, 0.05);
+    border-radius: 14px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    margin-top: auto;
+}
+
+.supportAvatar {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.supportBox p {
+    font-size: 0.8rem;
+    color: var(--text-main);
+    line-height: 1.4;
+    margin-bottom: 0.75rem;
+}
+
+.supportBtn {
+    background: var(--accent-blue);
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.supportBtn:hover {
+    background: var(--accent-blue-hover);
+}

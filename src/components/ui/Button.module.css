@@ -1,0 +1,33 @@
+.btn {
+    width: 100%;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.primary {
+    background-color: var(--accent-blue);
+    color: #ffffff;
+    border: none;
+}
+
+.primary:hover {
+    background-color: var(--accent-blue-hover);
+}
+
+.secondary {
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+}
+
+.secondary:hover {
+    background-color: var(--bg-app);
+}

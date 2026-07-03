@@ -1,0 +1,47 @@
+.splitWrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100vw;
+}
+
+.leftPanel {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-surface);
+}
+
+.rightPanel {
+    flex: 1;
+    background: #0f62fe;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    padding: 4rem;
+}
+
+@media (max-width: 968px) {
+    .rightPanel {
+        display: none;
+    }
+}
+
+.marketingContent {
+    max-width: 440px;
+    text-align: left;
+}
+
+.marketingContent h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+.marketingContent p {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
